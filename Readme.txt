@@ -69,3 +69,4 @@ Task-3 & 4: Web Development
 Conclusion:
 FinWise bridges the gap between professional design resources and functional development.
 The codebase provides a scalable foundation for a production-ready personal finance application.
+
